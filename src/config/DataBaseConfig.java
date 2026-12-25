@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DataBaseConfig {
     static String url = "jdbc:mysql://localhost:3306/bookmyshow";
     static String username= "root";
-    static String password = "password123";
+    static String password = "MY_PASSWORD";
 
 
     public static Connection getConnection() throws SQLException {
